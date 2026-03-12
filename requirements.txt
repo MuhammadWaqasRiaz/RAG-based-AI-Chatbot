@@ -1,0 +1,36 @@
+# FastAPI & Server
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+python-multipart==0.0.20
+
+# Configuration
+pydantic-settings==2.7.1
+python-dotenv==1.0.1
+
+# Vector Database
+faiss-cpu==1.9.0.post1
+
+# Embeddings
+sentence-transformers==3.3.1
+
+# Text Processing
+langchain-text-splitters==0.3.4
+tiktoken==0.8.0
+
+# Document Parsing
+PyPDF2==3.0.1
+python-docx==1.1.2
+
+# Web Scraping
+beautifulsoup4==4.12.3
+httpx==0.28.1
+lxml==5.3.0
+
+# LLM
+ollama==0.4.7
+
+# PDF Generation
+fpdf2==2.8.2
+
+# Utilities
+numpy>=2.1.0
